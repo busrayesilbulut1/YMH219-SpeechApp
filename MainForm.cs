@@ -105,7 +105,7 @@ namespace YMH219_SpeechApp
         private void btnResume_Click(object? sender, EventArgs e) => _ttsService.Resume();
 
         private void btnStop_Click(object? sender, EventArgs e) => _ttsService.Stop();
-
+        private void btnClearTts_Click(object? sender, EventArgs e) => txtTtsInput.Clear();
         private void btnSaveWav_Click(object? sender, EventArgs e)
         {
             using SaveFileDialog sfd = new()

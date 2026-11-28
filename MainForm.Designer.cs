@@ -25,6 +25,7 @@
             btnPause = new Button();
             btnResume = new Button();
             btnStop = new Button();
+            btnClearTts = new Button();
             btnSaveWav = new Button();
             tabStt = new TabPage();
             lblLanguage = new Label();
@@ -62,6 +63,7 @@
             tabTts.Controls.Add(btnPause);
             tabTts.Controls.Add(btnResume);
             tabTts.Controls.Add(btnStop);
+            tabTts.Controls.Add(btnClearTts);
             tabTts.Controls.Add(btnSaveWav);
             tabTts.Location = new Point(4, 24);
             tabTts.Name = "tabTts";
@@ -108,27 +110,32 @@
             txtTtsInput.Text = "Merhaba, bu metin YMH 219 Nesne Tabanlı Programlama dersi konuşma sentezleme uygulaması tarafından seslendirilmektedir.";
 
             btnSpeak.Location = new Point(15, 330);
-            btnSpeak.Size = new Size(105, 34);
+            btnSpeak.Size = new Size(92, 34);
             btnSpeak.Text = "Seslendir";
             btnSpeak.Click += btnSpeak_Click;
 
-            btnPause.Location = new Point(128, 330);
-            btnPause.Size = new Size(95, 34);
+            btnPause.Location = new Point(113, 330);
+            btnPause.Size = new Size(85, 34);
             btnPause.Text = "Duraklat";
             btnPause.Click += btnPause_Click;
 
-            btnResume.Location = new Point(231, 330);
-            btnResume.Size = new Size(95, 34);
+            btnResume.Location = new Point(204, 330);
+            btnResume.Size = new Size(88, 34);
             btnResume.Text = "Devam Et";
             btnResume.Click += btnResume_Click;
 
-            btnStop.Location = new Point(334, 330);
-            btnStop.Size = new Size(95, 34);
+            btnStop.Location = new Point(298, 330);
+            btnStop.Size = new Size(82, 34);
             btnStop.Text = "Durdur";
             btnStop.Click += btnStop_Click;
 
-            btnSaveWav.Location = new Point(485, 330);
-            btnSaveWav.Size = new Size(130, 34);
+            btnClearTts.Location = new Point(386, 330);
+            btnClearTts.Size = new Size(82, 34);
+            btnClearTts.Text = "Temizle";
+            btnClearTts.Click += btnClearTts_Click;
+
+            btnSaveWav.Location = new Point(474, 330);
+            btnSaveWav.Size = new Size(141, 34);
             btnSaveWav.Text = "WAV Olarak Kaydet";
             btnSaveWav.Click += btnSaveWav_Click;
 
@@ -217,6 +224,7 @@
         private Button btnPause;
         private Button btnResume;
         private Button btnStop;
+        private Button btnClearTts;
         private Button btnSaveWav;
         private Label lblLanguage;
         private ComboBox cmbLanguages;
